@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  overflow: hidden;
+  background: #0f2027;
+  color: white;
+}
+
+/* HERO SECTION */
+#hero {
+  height: 100vh;
+  position: relative;
+  background: linear-gradient(to bottom, #1c92d2, #f2fcfe);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#hero-content {
+  text-align: center;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+#hero-content h1 {
+  font-size: 2.5rem;
+}
+
+#hero-content span {
+  font-size: 1.5rem;
+}
+
+#hero-content p {
+  margin: 10px 0;
+}
+
+#startBtn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #e91e63;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#superman {
+  position: absolute;
+  bottom: -120px;
+  width: 120px;
+  transition: transform 0.1s linear;
+}
+
+/* Scroll hint */
+#scrollHint {
+  position: absolute;
+  bottom: 20px;
+  opacity: 0.7;
+}
+
+/* NORMAL SECTIONS */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+  background: #0f2027;
+}
+
+.timeline {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.timeline li {
+  margin: 10px 0;
+}
+
+.end {
+  background: #1c1c1c;
+}
